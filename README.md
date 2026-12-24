@@ -1,5 +1,5 @@
 # Optimization-of-Graffiti-Detection-in-Autonomous-Drones: Effect of Image Resolution and Confidence Threshold Tuning
-Oxford Journal of Student Scholarship May 2025 Issue 
+Oxford Journal of Student Scholarship May 2026 Issue 
 
 
 
